@@ -1,6 +1,9 @@
 import { Engine, Scene, Vector3, HemisphericLight, MeshBuilder, HavokPlugin } from "@babylonjs/core";
 import HavokPhysics from "@babylonjs/havok";
 
+/**
+ * 
+ */
 export class App {
     private canvas: HTMLCanvasElement;
     private graphicsEngine: Engine;

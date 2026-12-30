@@ -7,7 +7,13 @@
     <title>virtual-cv-experience</title>
   </head>
   <body>
-    <div id="app"></div>
     <script type="module" src="/src/main.ts"></script>
+    <template id="fault-template">
+      <div class="fault-overlay">
+        <h1 id="fault-title">Execution Halted</h1>
+        <p id="fault-message">Failed to initialize the core application graphics loop.</p> <!-- TODO: change -->
+        <small id="fault-detail"></small>
+      </div>
+    </template>
   </body>
 </html>
