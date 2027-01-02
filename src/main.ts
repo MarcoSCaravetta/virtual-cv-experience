@@ -1,4 +1,4 @@
-import './style.css'
+import './styles/index.css';
 import { App } from './core/App';
 import { SystemOverlayManager } from './platform/SystemOverlayManager';
 

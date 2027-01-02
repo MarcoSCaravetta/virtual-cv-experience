@@ -1,0 +1,30 @@
+.printable-resume {
+  display: none;
+}
+
+@media print {
+  html,
+  body {
+    overflow: visible;
+    width: auto;
+    height: auto;
+    background: #ffffff;
+    color: #000000;
+  }
+
+  #gameCanvas,
+  .game-ui-root,
+  .ui-overlay-layer,
+  .system-overlay,
+  .system-status-strip {
+    display: none !important;
+  }
+
+  .printable-resume {
+    display: block;
+    padding: 0;
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #111111;
+  }
+}

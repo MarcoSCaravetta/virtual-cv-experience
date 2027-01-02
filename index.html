@@ -4,15 +4,20 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>virtual-cv-experience</title>
+    <title>Virtual CV Experience</title>
   </head>
   <body>
     <script type="module" src="/src/main.ts"></script>
     <template id="fault-template">
-      <div class="fault-overlay">
-        <h1 id="fault-title">Execution Halted</h1>
-        <p id="fault-message">Failed to initialize the core application graphics loop.</p> <!-- TODO: change -->
-        <small id="fault-detail"></small>
+      <div class="system-overlay" role="alertdialog" aria-modal="true" aria-labelledby="fault-title">
+        <div class="fault-container">
+          <h1 id="fault-title">Execution Halted</h1>
+          <p id="fault-message">The application encountered a critical graphics or physics error and stopped safely.</p>
+          <small id="fault-detail"></small>
+          <div class="system-actions">
+            <button type="button" class="system-btn system-btn--primary" onclick="window.location.reload()">Reload Application</button>
+          </div>
+        </div>
       </div>
     </template>
   </body>

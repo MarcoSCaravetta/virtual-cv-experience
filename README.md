@@ -22,7 +22,8 @@ An interactive first-person 3D museum walkthrough and mini-game showcase built w
 ### Finite State Machine & State Stack
 
 - **Navigation Model:** Deterministic Finite State Machine (FSM) layered with a breadcrumb State Stack (`pushState` overlays modal contexts while preserving underlying state; `popState` via `Esc` or Back restores the prior context).
-- **Core States:** `START_MENU`, `CREDITS`, `SETTINGS`, `IN_GAME_MAIN`, `IN_GAME_PAUSE`, `MINIGAME_START_MENU`, `MINIGAME_MAIN`, `MINIGAME_PAUSE`, and `CRASH` *(subject to refinement as subsystems evolve)*.
+- **Core States:** 
+  `BOOT`, `START_MENU`, `LOADING_WORLD`, `SETTINGS`, `CREDITS`, `IN_GAME_MAIN`, `IN_GAME_PAUSE`, `RESUME_VIEWER`, `INSPECT_OBJECT`, `MINIGAME_MENU`, `MINIGAME_MAIN`, `MINIGAME_PAUSE`, `CRASH` *(subject to refinement as subsystems evolve)*.
 - **Reliability & Memory Guarantees:**
   - **Transition Guards:** Enforces a typed state transition matrix and blocks concurrent re-entrant transitions.
   - **Deterministic Disposal:** Enforces `dispose()` cleanup contracts across Babylon.js meshes, materials, textures, observers, and Havok rigid bodies to prevent WebGL and WASM memory leaks.
